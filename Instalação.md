@@ -1,5 +1,3 @@
-# Instalação manual
-
 # Utilizando o Boss (Gerenciador de dependências)
 Assumindo que já tenha instalado o Boss em sua máquina, crie um diretório para salvar a sua aplicação, e torne o seu diretório ativo.
 ```cmd
@@ -23,4 +21,12 @@ Com a sua aplicação salva no diretório my-api e com o Boss inicializado, inst
 
 ```cmd
 $ boss install horse
+```
+
+# Instalação manual
+
+Se você escolher pela instalação manual, basta adicionar o seguinte diretório em seu projeto, acessando `Project > Options > Building > Delphi Compiler >  Search path
+
+```
+../horse/src
 ```
